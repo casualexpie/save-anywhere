@@ -4,6 +4,7 @@ A BepInEx mod for **Casualties: Unknown** (formerly Scav Prototype) that saves y
 
 - Version: **1.8.1**
 - Download: [Nexus Mods](https://www.nexusmods.com/scavprototype/mods/885)
+- Source: [opensource.smellypawz.com](https://opensource.smellypawz.com/save-anywhere/) and [GitHub](https://github.com/casualexpie/save-anywhere)
 - License: [casualexpie Source-Available License](LICENSE.md). You can read it and build it for yourself, but you can't redistribute it.
 
 ## Files
