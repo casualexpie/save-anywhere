@@ -1,0 +1,9 @@
+bin/
+obj/
+out/
+lib/
+art/
+*.dll
+*.exe
+*.zip
+*.tar.gz
