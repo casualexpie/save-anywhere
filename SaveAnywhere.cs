@@ -3354,7 +3354,7 @@ namespace SaveAnywhere
     internal static class SelfUpdate
     {
         private const string Server = "https://updates.smellypawz.com";
-        private const string FilesPage = "https://www.nexusmods.com/scavprototype/mods/885?tab=files";
+        private const string FilesPage = "https://mymods.smellypawz.com/save-anywhere/";
         internal static bool Checked;
         internal static string NewVersion = "", Notes = "";
         private static bool available, dismissed;
@@ -3376,7 +3376,7 @@ namespace SaveAnywhere
                 NewVersion = (string)o["version"] ?? "";
                 Notes = ((string)o["notes"] ?? "").Replace("<", "").Replace(">", "");
                 available = true;
-                Plugin.Log.LogInfo("Save Anywhere " + NewVersion + " is out on Nexus.");
+                Plugin.Log.LogInfo("Save Anywhere " + NewVersion + " is out.");
             }
             catch (Exception e) { Plugin.Log.LogWarning("Couldn't read the update check: " + e.Message); }
         }
@@ -3405,9 +3405,9 @@ namespace SaveAnywhere
             Rect r = new Rect((vw - w) * 0.5f, 20f, w, 126f);
             GUI.Box(r, GUIContent.none, box);
             GUI.Label(new Rect(r.x + 16f, r.y + 8f, w - 32f, 28f), "Save Anywhere " + NewVersion + " is out", head);
-            GUI.Label(new Rect(r.x + 16f, r.y + 38f, w - 32f, 40f), Notes.Length > 0 ? Notes : "Get the new version from the Nexus page.", text);
+            GUI.Label(new Rect(r.x + 16f, r.y + 38f, w - 32f, 40f), Notes.Length > 0 ? Notes : "Get the new version from any of the mod's pages.", text);
             float by = r.yMax - 42f;
-            if (GUI.Button(new Rect(r.x + 16f, by, 170f, 32f), "OPEN NEXUS", button)) Application.OpenURL(FilesPage);
+            if (GUI.Button(new Rect(r.x + 16f, by, 170f, 32f), "GET IT", button)) Application.OpenURL(FilesPage);
             if (GUI.Button(new Rect(r.xMax - 106f, by, 90f, 32f), "LATER", button)) dismissed = true;
         }
     }

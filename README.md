@@ -20,7 +20,7 @@ Save Anywhere works fully offline. It only goes online for these:
 
 | Address | When | What is sent |
 | --- | --- | --- |
-| `updates.smellypawz.com/v1/latest` | Once on the main menu | The mod's version number. If a newer version is out, a banner links to the Nexus files page. The mod **never downloads or installs anything by itself**. |
+| `updates.smellypawz.com/v1/latest` | Once on the main menu | The mod's version number. If a newer version is out, a banner links to mymods.smellypawz.com. The mod **never downloads or installs anything by itself**. |
 | `cloud.smellypawz.com` | Only if you turn on **Cloud saves** (off by default, the game asks first) | Your save slots and their details (layer, character, run type, run time, when it was saved), a random account id and token. No name, email or password. |
 | `cloud.smellypawz.com/v1/share` | Only when you click **SHARE THIS SAVE** or load a share code | A copy of that one save slot. The code expires after 7 days. |
 
